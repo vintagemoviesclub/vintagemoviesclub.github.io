@@ -17,6 +17,7 @@
     --blue:#2563eb;
     --blue-hover:#1d4ed8;
     --blue-soft:#dbe7fb;
+    --hover:#f3f4f6;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -76,8 +77,12 @@
     font-size:.86rem;line-height:1.25;text-align:center;white-space:nowrap;
     transition:background .12s,border-color .12s,color .12s;
   }
-  .months a:hover,.months a:focus-visible{
-    background:var(--blue);border-color:var(--blue);color:#fff;text-decoration:none;
+  .months a:hover{
+    background:var(--hover);color:var(--blue);text-decoration:none;
+  }
+  .months a:focus-visible{
+    background:var(--hover);color:var(--blue);text-decoration:none;
+    outline:2px solid var(--blue);outline-offset:2px;
   }
 
   /* ---- footer ---- */

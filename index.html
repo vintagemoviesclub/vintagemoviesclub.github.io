@@ -71,9 +71,10 @@
   .months li{break-inside:avoid;margin-bottom:8px}
   .months li:last-child{margin-bottom:0}
   .months a{
-    display:block;padding:7px 10px;border:1px solid var(--border);
+    display:block;padding:6px 10px;border:1px solid var(--border);
     border-radius:7px;background:var(--card);color:var(--text);
-    font-size:.86rem;text-align:center;white-space:nowrap;
+    font-size:.86rem;line-height:1.25;text-align:center;white-space:nowrap;
+    transition:background .12s,border-color .12s,color .12s;
   }
   .months a:hover,.months a:focus-visible{
     background:var(--blue);border-color:var(--blue);color:#fff;text-decoration:none;

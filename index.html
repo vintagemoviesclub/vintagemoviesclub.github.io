@@ -51,7 +51,7 @@
   }
   .intro{
     background:var(--card);border:1px solid var(--border);border-radius:10px;
-    padding:16px 18px;margin:0 0 26px;
+    padding:18px;margin:0 0 26px;text-align:center;
   }
   .intro h2{margin:0 0 6px;font-size:1.02rem;font-weight:700}
   .intro p{margin:0;color:var(--muted);font-size:.9rem}
@@ -74,7 +74,6 @@
     display:block;padding:7px 10px;border:1px solid var(--border);
     border-radius:7px;background:var(--card);color:var(--text);
     font-size:.86rem;text-align:center;white-space:nowrap;
-    transition:background .12s,border-color .12s,color .12s;
   }
   .months a:hover,.months a:focus-visible{
     background:var(--blue);border-color:var(--blue);color:#fff;text-decoration:none;
@@ -83,7 +82,7 @@
   /* ---- footer ---- */
   footer{
     max-width:1200px;margin:0 auto;padding:0 16px 48px;
-    color:var(--muted);font-size:.85rem;
+    color:var(--muted);font-size:.85rem;text-align:center;
   }
   footer p{margin:4px 0}
 
@@ -266,9 +265,18 @@
   </div>
 
   <footer>
-    <p>Дані зберігаються в <a href="https://archive.org/details/ictv-tv-programs-archive">Internet Archive</a>.</p>
-    <p>© <a href="https://film-reviews.com.ua/">Клуб вінтажного кіно</a></p>
+    <p>Дані зберігаються в Internet Archive &bull;
+       <a href="https://archive.org/details/ictv-tv-programs-archive">Переглянути на archive.org</a></p>
+    <p>&copy; <a href="https://film-reviews.com.ua/">Клуб вінтажного кіно</a>,
+       <span id="yr">2026-2026</span></p>
   </footer>
+
+  <script>
+    (function(){
+      var start = 2026, now = new Date().getFullYear(), el = document.getElementById('yr');
+      if (el) el.textContent = start + '-' + Math.max(now, start);
+    })();
+  </script>
 
 </body>
 </html>

@@ -1,6 +1,6 @@
-# Архів сканованих програм телепередач каналу ICTV 90-х
-### Програми телеканалу ICTV (1992–2000)
+# Клуб вінтажного кіно film-reviews.com.ua на GitHub
 
-Онлайн: https://vintagemoviesclub.github.io
-
-<img width="1917" height="913" alt="Screenshot from 2026-12-21 13-18-41" src="https://github.com/user-attachments/assets/8d296fe0-dd37-4d7c-9476-111456b3da29" />
+- [Рецензії, огляди фільмів і серіалів](https://film-reviews.com.ua/)
+- [Міжнародна комерційна телерадіокомпанія ICTV: історія становлення, культурна спадщина 1991-2000 років](https://zenodo.org/records/22003129) (Zenodo)
+- [Міжнародна комерційна телерадіокомпанія ICTV: історія становлення, культурна спадщина 1991-2000 років](https://github.com/vintagemoviesclub/ictv) (GitHub)
+- [Архів сканованих програм телепередач каналу ICTV 90-х](https://vintagemoviesclub.github.io)
